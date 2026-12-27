@@ -85,13 +85,18 @@
     }
   ],
   "sales": [],
-  "rules": "Wash hands 20 seconds before cooking.\nKeep raw and cooked food separate.\nRefrigerate leftovers within 2 hours.\nReheat thoroughly to 74C.",
+  "rules": "Wash hands 20 seconds before cooking.\nKeep raw and cooked food separate.\nRefrigerate leftovers within 2 hours.\nReheat thoroughly to 74C. HAR SJKNDFKNASDFASDF",
   "account": {
     "name": "Admin",
     "email": "admin",
     "pw": ""
   },
   "log": [
+    {
+      "t": 1798400897455,
+      "p": "Learn",
+      "m": "Safety rules updated"
+    },
     {
       "t": 1798400888330,
       "p": "Recipes",
