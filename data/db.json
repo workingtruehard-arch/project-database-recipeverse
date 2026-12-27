@@ -1,0 +1,92 @@
+{
+  "recipes": [
+    {
+      "id": "paneer",
+      "title": "Shahi Paneer Butter Masala",
+      "category": "Homemade Special",
+      "cuisine": "Mughlai",
+      "time": 30,
+      "level": "Easy",
+      "price": 0,
+      "yt": "",
+      "img": "",
+      "ing": "Paneer (Cottage Cheese) | 250 | g\nRipe Tomatoes | 4 | pcs\nCashew Nuts (Kaju) | 12 | pcs\nUnsalted Butter | 30 | g\nGinger-Garlic Paste | 1.5 | tbsp",
+      "steps": "Boil the tomatoes and cashews in 1 cup water on medium flame for 10 minutes until soft. | 10\nCool slightly and blend into a smooth puree. | 2\nMelt butter and fry ginger paste on low flame for 1 minute. | 1\nStrain in the puree, add sugar and salt, simmer 5 minutes. | 5\nAdd paneer cubes, cook 2 minutes and serve hot. | 2",
+      "tips": "Soak paneer in warm salted water for 5 minutes to keep it soft.\nRefrigerate leftover gravy within 2 hours."
+    },
+    {
+      "id": "poha",
+      "title": "Crispy Masala Poha",
+      "category": "Breakfast",
+      "cuisine": "Indian",
+      "time": 15,
+      "level": "Easy",
+      "price": 0,
+      "yt": "",
+      "img": "",
+      "ing": "Poha | 200 | g\nOnion | 1 | pcs\nPeanuts | 30 | g\nTurmeric | 0.5 | tsp",
+      "steps": "Rinse poha in a sieve and rest 5 minutes. | 5\nTemper mustard and peanuts, add onion and turmeric. | 3\nFold in poha, cover 2 minutes, finish with lemon. | 2",
+      "tips": "Never soak poha in standing water or it turns mushy."
+    },
+    {
+      "id": "biryani",
+      "title": "Veg Biryani",
+      "category": "Rice",
+      "cuisine": "Mughlai",
+      "time": 45,
+      "level": "Medium",
+      "price": 0,
+      "yt": "",
+      "img": "",
+      "ing": "Basmati Rice | 300 | g\nMixed Vegetables | 250 | g\nCurd | 100 | g\nBiryani Masala | 2 | tbsp",
+      "steps": "Parboil rice with whole spices and drain. | 8\nCook vegetables in curd and masala for 10 minutes. | 10\nLayer rice and veg, seal and dum cook 20 minutes. | 20",
+      "tips": "Rest biryani 10 minutes before opening the lid."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "l1",
+      "title": "Knife safety basics",
+      "body": "Grip the handle, curl fingertips, cut on a stable board."
+    },
+    {
+      "id": "l2",
+      "title": "Oil temperature guide",
+      "body": "Low 130C, medium 160C, high 190C. Never fill a kadhai more than half."
+    }
+  ],
+  "banners": [],
+  "cuisines": [
+    {
+      "name": "Indian"
+    },
+    {
+      "name": "Mughlai"
+    },
+    {
+      "name": "Chinese"
+    }
+  ],
+  "cats": [
+    {
+      "name": "Homemade Special"
+    },
+    {
+      "name": "Breakfast"
+    },
+    {
+      "name": "Rice"
+    },
+    {
+      "name": "Snacks"
+    }
+  ],
+  "sales": [],
+  "rules": "Wash hands 20 seconds before cooking.\nKeep raw and cooked food separate.\nRefrigerate leftovers within 2 hours.\nReheat thoroughly to 74C.",
+  "account": {
+    "name": "Admin",
+    "email": "admin",
+    "pw": ""
+  },
+  "log": []
+}
