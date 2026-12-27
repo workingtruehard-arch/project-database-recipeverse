@@ -1,6 +1,20 @@
 {
   "recipes": [
     {
+      "id": "rmy697bhd",
+      "title": "TEST RECIPE",
+      "cuisine": "Indian",
+      "category": "Breakfast",
+      "time": 15,
+      "level": "Easy",
+      "price": 0,
+      "yt": "https://www.youtube.com/embed/qt9ZbuYx_d4",
+      "img": "",
+      "ing": "TEST INGRIDENT | 222 | 33\nTEST 333 | 33 | 23",
+      "steps": "FIRST COOK AND THROW THE OUT WINDOW AND NICE ONE | 30",
+      "tips": "PLEASE MAKE YOUR SELFT COOL NICE BRO"
+    },
+    {
       "id": "paneer",
       "title": "Shahi Paneer Butter Masala",
       "category": "Homemade Special",
@@ -88,5 +102,11 @@
     "email": "admin",
     "pw": ""
   },
-  "log": []
+  "log": [
+    {
+      "t": 1798400464609,
+      "p": "Recipes",
+      "m": "Added recipes"
+    }
+  ]
 }
