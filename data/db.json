@@ -18,20 +18,6 @@
       "sample": false
     },
     {
-      "id": "paneer",
-      "title": "Shahi Paneer Butter Masala",
-      "category": "Homemade Special",
-      "cuisine": "Mughlai",
-      "time": 30,
-      "level": "Easy",
-      "price": 0,
-      "yt": "",
-      "img": "",
-      "ing": "Paneer (Cottage Cheese) | 250 | g\nRipe Tomatoes | 4 | pcs\nCashew Nuts (Kaju) | 12 | pcs\nUnsalted Butter | 30 | g\nGinger-Garlic Paste | 1.5 | tbsp",
-      "steps": "Boil the tomatoes and cashews in 1 cup water on medium flame for 10 minutes until soft. | 10\nCool slightly and blend into a smooth puree. | 2\nMelt butter and fry ginger paste on low flame for 1 minute. | 1\nStrain in the puree, add sugar and salt, simmer 5 minutes. | 5\nAdd paneer cubes, cook 2 minutes and serve hot. | 2",
-      "tips": "Soak paneer in warm salted water for 5 minutes to keep it soft.\nRefrigerate leftover gravy within 2 hours."
-    },
-    {
       "id": "poha",
       "title": "Crispy Masala Poha",
       "category": "Breakfast",
@@ -106,6 +92,11 @@
     "pw": ""
   },
   "log": [
+    {
+      "t": 1798400888330,
+      "p": "Recipes",
+      "m": "Deleted recipes"
+    },
     {
       "t": 1798400832612,
       "p": "Recipes",
